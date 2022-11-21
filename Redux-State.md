@@ -1,4 +1,4 @@
-store = {
+```store = {
   session: {},
   allSpots: {
     [spotId]: {
@@ -27,4 +27,4 @@ store = {
       ReviewImages: [imagesData],
     },
   },
-};
+};```
